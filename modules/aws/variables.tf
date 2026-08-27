@@ -37,3 +37,15 @@ variable "environment" {
     error_message = "environment must not be empty or whitespace-only."
   }
 }
+
+variable "enable_dynamodb" {
+  type        = bool
+  description = "Whether to create the DynamoDB table."
+  default     = false
+}
+
+variable "enable_ecr" {
+  type        = bool
+  description = "Whether to create the ECR repository."
+  default     = false
+}
