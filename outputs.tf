@@ -27,3 +27,18 @@ output "ecr_repository_arn" {
   description = "The ARN of the ECR repository (null if disabled)."
   value       = module.aws.ecr_repository_arn
 }
+
+output "snowflake_warehouse_name" {
+  description = "The name of the Snowflake warehouse (null if disabled)."
+  value       = module.snowflake.warehouse_name
+}
+
+output "snowflake_database_name" {
+  description = "The name of the Snowflake database (null if disabled)."
+  value       = module.snowflake.database_name
+}
+
+output "snowflake_role_name" {
+  description = "The name of the Snowflake account role (null if disabled)."
+  value       = module.snowflake.role_name
+}

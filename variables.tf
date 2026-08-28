@@ -19,3 +19,9 @@ variable "enable_ecr" {
   description = "Whether to create the ECR repository."
   default     = false
 }
+
+variable "enable_snowflake" {
+  type        = bool
+  description = "Whether to create the Snowflake resources (warehouse, database, role, and grant)."
+  default     = false
+}
